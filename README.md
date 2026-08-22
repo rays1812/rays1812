@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Ray 👋
 
-<!--
-**rays1812/rays1812** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student and aspiring Web Developer from Indonesia.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MySQL
+
+### 📚 Currently Learning
+
+- Building full-stack web applications
+- Git & GitHub
+- Backend development with PHP
+- Database management with MySQL
+
+### 🚀 Projects
+
+I'm currently building projects to improve my web development skills.
+
+---
+
+📫 Feel free to explore my repositories!
